@@ -1,10 +1,10 @@
 This guide will give you a detailed explanation of each applied tweak in the ISO.
 
 ## Contents
-1. [GRUB](#GRUB)
-2. [Intel and nVidia cards](#Intel-and-nVidia-cards)
-3. [WiFi](#WiFi)
-4. [Power management](#Power-management)
+1. [GRUB](#grub)
+2. [Intel and nVidia cards](#intel-and-nvidia-cards)
+3. [WiFi](#wifi)
+4. [Power management](#power-management)
 
 ## GRUB
 The first tweak applied to the ISO is the list of boot options at in the GRUB entry. The added options are the following:
