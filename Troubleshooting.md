@@ -1,0 +1,26 @@
+This page will cover some common problems found and the relative solution/workaround.
+
+## Hissing noise when using headphones
+If you hear some annoying hissing sounds when using headphones, try opening a terminal and typing `alsamixer`.
+You should see something like this:
+![](https://i.imgur.com/HpQk4Cr.png)
+Use the arrow buttons for selecting "Headphone Mic" (the third column) and set it to 1 or 2dB, making sure it's not muted (when something is muted in alsamixer there are two MM in the box below the colored column). If it's muted, simply press M.
+
+If it doesn't work, you could try disabling audio power saving simply by editing (as root) `/etc/default/tlp` and changing this line:
+```shell
+SOUND_POWER_SAVE_ON_BAT=1
+```
+to
+```shell
+SOUND_POWER_SAVE_ON_BAT=0
+```
+
+## Graphic stuttering
+If you notice some graphic stuttering and it really bothers you, try first disabling panel self refresh. To do that edit as root 
+`/etc/modprobe.d/i915.conf`, and delete `enable_psr=2`. The line should be something like:
+```shell
+options i915 enable_fbc=1 enable_guc=-1 disable_power_well=0 fastboot=1
+```
+After editing the file, update the kernel boot image by using `sudo update-initramfs -u`.
+If the stuttering is still present, disable also the framebuffer compression option, by deleting `enable_fbc=1`.
+If neither this fixes the stuttering, simply delete the file (`sudo rm /etc/modprobe.d/i915.conf && sudo update-initramfs -u`).
