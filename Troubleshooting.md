@@ -24,3 +24,6 @@ options i915 enable_fbc=1 enable_guc=-1 disable_power_well=0 fastboot=1
 After editing the file, update the kernel boot image by using `sudo update-initramfs -u`.
 If the stuttering is still present, disable also the framebuffer compression option, by deleting `enable_fbc=1`.
 If neither this fixes the stuttering, simply delete the file (`sudo rm /etc/modprobe.d/i915.conf && sudo update-initramfs -u`).
+
+## Problems with suspend/resume
+If you are having troubles with suspend/resume, check your BIOS for the "Force S3" option in the power management section, or try updating the kernel using some utilities like [UKUU](https://github.com/teejee2008/ukuu).
