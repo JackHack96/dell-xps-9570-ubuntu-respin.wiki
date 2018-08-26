@@ -26,4 +26,5 @@ If the stuttering is still present, disable also the framebuffer compression opt
 If neither this fixes the stuttering, simply delete the file (`sudo rm /etc/modprobe.d/i915.conf && sudo update-initramfs -u`).
 
 ## Problems with suspend/resume
-If you are having troubles with suspend/resume, check your BIOS for the "Force S3" option in the power management section, or try updating the kernel using some utilities like [UKUU](https://github.com/teejee2008/ukuu).
+~~If you are having troubles with suspend/resume, check your BIOS for the "Force S3" option in the power management section~~ (valid till BIOS 1.2.x), or try updating the kernel using some utilities like [UKUU](https://github.com/teejee2008/ukuu).
+Check for the `mem_sleep_default=deep` option in your GRUB config file.
