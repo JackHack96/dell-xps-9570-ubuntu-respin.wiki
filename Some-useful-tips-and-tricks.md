@@ -1,4 +1,4 @@
-Thanks to @sjabasti for the tips.
+Thanks to [sjabasti](https://github.com/sjabasti) for the tips.
 # Thermal Modes
 On Windows there exist a Dell Power Manager to set some hidden bios thermal settings, a similar tool exists for Linux.
 Install it with:
@@ -11,6 +11,7 @@ The supported thermal modes are:
 * `cool-bottom`
 * `quiet`
 * `performance`
+
 And the default one is `balanced`.
 For more info, see Arch wiki page about the XPS 13 (valid for XPS 15 also): [https://wiki.archlinux.org/index.php/Dell_XPS_13_(9370)#Thermal_Modes_.2F_Fan_profiles](https://wiki.archlinux.org/index.php/Dell_XPS_13_(9370)#Thermal_Modes_.2F_Fan_profiles)
 
