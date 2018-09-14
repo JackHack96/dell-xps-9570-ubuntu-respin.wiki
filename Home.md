@@ -5,4 +5,5 @@ Here you can find some useful troubleshooting info, or detailed information on a
 * [Troubleshooting common problems](https://github.com/JackHack96/dell-xps-9570-ubuntu-respin/wiki/Troubleshooting)
 
 While here you can find some tips and tricks
+
 [https://github.com/JackHack96/dell-xps-9570-ubuntu-respin/wiki/Some-useful-tips-and-tricks](https://github.com/JackHack96/dell-xps-9570-ubuntu-respin/wiki/Some-useful-tips-and-tricks)
