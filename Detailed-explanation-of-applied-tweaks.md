@@ -20,7 +20,7 @@ These the more important, as they allow to prevent nouveau (the open source nVid
 * `mem_sleep_default=deep`
 This fixes the resume problems with the nVidia card.
 ## Intel and nVidia cards
-After installing the official nVidia binary driver (currently version 396), the script creates a systemd service named `gpuoff`. This is a simple workaround for disabling the nVidia discrete card at boot, because PRIME is not working properly (if you have a normal Ubuntu installation, you'll notice that even if you switch using the Intel card, the nVidia one will still be on, consuming unnecessary power.
+After installing the official nVidia binary driver (currently version 410), the script creates a systemd service named `gpuoff`. This is a simple workaround for disabling the nVidia discrete card at boot, because PRIME is not working properly (if you have a normal Ubuntu installation, you'll notice that even if you switch using the Intel card, the nVidia one will still be on, consuming unnecessary power.
 The `gpuoff` service simply issues a command at startup that power off the discrete card (that's why you'll see a red "FAILED" message on the startup log when disabling the splash screen).
 ## WiFi
 The build script simply downloads the latest firmware available for the Atheros WiFi card from [here](https://github.com/kvalo/ath10k-firmware).
