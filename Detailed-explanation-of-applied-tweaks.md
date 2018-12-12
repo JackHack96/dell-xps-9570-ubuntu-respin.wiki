@@ -30,3 +30,8 @@ Other than that, few experimental options for the Intel card are activated:
 options i915 enable_fbc=1 enable_guc=3 disable_power_well=0 fastboot=1
 ```
 Being experimental, they can have some impact on smoothness or stability, but they can easily be turned off as covered by the troubleshooting page you can find in the wiki.
+The
+```shell
+options dell-smm-hwmon restricted=0 force=1
+```
+line loads `dell-smm-hwmon` kernel module, which allow to check thermal-related things
