@@ -29,9 +29,15 @@ Other than that, few experimental options for the Intel card are activated:
 ```shell
 options i915 enable_fbc=1 enable_guc=3 disable_power_well=0 fastboot=1
 ```
+* `enable_fbc=1` turns on framebuffer compression, that can reduce power consumption while reducing memory bandwidth needed for screen refreshes.
+* `enable_guc=3` just force loading the GuC/HuC firmware, enabling some video features.
+* `disable_power_well=0` Try to disable possible power wells
+* `fastboot=1` Just enable faster display boot
 Being experimental, they can have some impact on smoothness or stability, but they can easily be turned off as covered by the troubleshooting page you can find in the wiki.
 The
 ```shell
 options dell-smm-hwmon restricted=0 force=1
 ```
 line loads `dell-smm-hwmon` kernel module, which allow to check thermal-related things
+## Audio
+The XPS is capable of reproducing high quality audio, so I enabled it by shipping a tweaked configuration of PulseAudio, following this guide: [https://medium.com/@gamunu/enable-high-quality-audio-on-linux-6f16f3fe7e1f](https://medium.com/@gamunu/enable-high-quality-audio-on-linux-6f16f3fe7e1f)
