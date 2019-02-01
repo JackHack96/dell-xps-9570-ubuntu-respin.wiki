@@ -28,3 +28,13 @@ If neither this fixes the stuttering, simply delete the file (`sudo rm /etc/modp
 ## Problems with suspend/resume
 ~~If you are having troubles with suspend/resume, check your BIOS for the "Force S3" option in the power management section~~ (valid till BIOS 1.2.x), or try updating the kernel using some utilities like [UKUU](https://github.com/teejee2008/ukuu).
 Check for the `mem_sleep_default=deep` option in your GRUB config file.
+
+## Audio cracking/glitches during for example youtube watching
+Source: [arch linux wiki](https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting#Glitches.2C_skips_or_crackling)
+To turn timer-based scheduling off add tsched=0 in /etc/pulse/default.pa:
+`load-module module-udev-detect tsched=0`
+Then restart the PulseAudio server:
+```bash
+pulseaudio -k
+pulseaudio --start #(if not started automatically)
+```
