@@ -30,7 +30,7 @@ If neither this fixes the stuttering, simply delete the file (`sudo rm /etc/modp
 Check for the `mem_sleep_default=deep` option in your GRUB config file.
 
 ## Audio cracking/glitches during for example youtube watching
-Source: [arch linux wiki](https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting#Glitches.2C_skips_or_crackling)
+Source: [arch linux wiki](https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting#Glitches.2C_skips_or_crackling)   
 To turn timer-based scheduling off add tsched=0 in /etc/pulse/default.pa:
 `load-module module-udev-detect tsched=0`
 Then restart the PulseAudio server:
