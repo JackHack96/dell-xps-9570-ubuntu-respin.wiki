@@ -34,3 +34,5 @@ You can also do this at once by running the following command in a terminal:
 ```shell
 echo "export MOZ_ACCELERATED=1 MOZ_WEBRENDER=1" >> ~/.profile
 ```
+If you're experiencing troubles then just delete the line.
+If you're having speed troubles, try disabling multi-process by opening `about:config` and editing `browser.tabs.remote`, selecting `false` as a value.
