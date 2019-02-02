@@ -26,3 +26,9 @@ sudo tlp bat
 ```
 # Gnome extension for CPU management
 [https://extensions.gnome.org/extension/945/cpu-power-manager/](https://extensions.gnome.org/extension/945/cpu-power-manager/)
+
+# Firefox performance tuning
+By default Firefox hardware acceleration is disabled on Linux. I noticed that on this system it works ok, so if you want to enjoy faster rendering just edit the `.profile` file in the home directory and add the following line:
+`export MOZ_ACCELERATED=1 MOZ_WEBRENDER=1`.
+You can also do this at once by running the following command in a terminal:
+`echo "export MOZ_ACCELERATED=1 MOZ_WEBRENDER=1" >> ~/.profile`
