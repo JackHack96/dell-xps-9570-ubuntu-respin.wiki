@@ -40,3 +40,17 @@ Then restart the PulseAudio server:
 pulseaudio -k
 pulseaudio --start #(if not started automatically)
 ```
+
+Enabling AHCI mode for Windows dual booting
+In order to install Ubuntu or any Linux distro, you need to set the storage drive to AHCI mode.
+
+Click the start menu, search and run Command Prompt as an admin.
+Run: bcdedit /set {current} safeboot minimal
+Reboot.
+Tap F2 when you see the Dell logo, until it loads the BIOS/UEFI setup.
+Under Settings, select System Configuration then SATA Operation and enable AHCI mode.
+Press "Apply", "Save as Custom User Settings?" and then "Exit".
+Windows will boot into Safemode and will require you to login.
+Open the Command Prompt as an admin again (Windows + R, type in cmd and press Ctrl+Shift+Enter)
+Run: bcdedit /deletevalue {current} safeboot
+Reboot.
