@@ -41,7 +41,7 @@ pulseaudio -k
 pulseaudio --start #(if not started automatically)
 ```
 
-Enabling AHCI mode for Windows dual booting
+## Enabling AHCI mode for Windows dual booting
 In order to install Ubuntu or any Linux distro, you need to set the storage drive to AHCI mode.
 
 Click the start menu, search and run Command Prompt as an admin.
