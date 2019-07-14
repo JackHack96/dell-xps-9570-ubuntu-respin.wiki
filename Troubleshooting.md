@@ -41,6 +41,9 @@ pulseaudio -k
 pulseaudio --start #(if not started automatically)
 ```
 
+## Disable Bluetooth at startup
+Check here [https://askubuntu.com/questions/1035009/how-to-have-bluetooth-disabled-per-default](https://askubuntu.com/questions/1035009/how-to-have-bluetooth-disabled-per-default)
+
 ## Enabling AHCI mode for Windows dual booting
 In order to install Ubuntu or any Linux distro, you need to set the storage drive to AHCI mode.
 
