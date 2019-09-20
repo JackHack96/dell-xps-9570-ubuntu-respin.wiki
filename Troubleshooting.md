@@ -28,6 +28,7 @@ If neither this fixes the stuttering, simply delete the file (`sudo rm /etc/modp
 ## Problems with suspend/resume
 ~~If you are having troubles with suspend/resume, check your BIOS for the "Force S3" option in the power management section~~ (valid till BIOS 1.2.x), or try updating the kernel using some utilities like [UKUU](https://github.com/teejee2008/ukuu).
 Check for the `mem_sleep_default=deep` option in your GRUB config file.
+Unfortunately, after resuming from suspend, it's common to see higher power consumption, however there's a workaround, though it's rather bothersome. Check [here](https://github.com/JackHack96/dell-xps-9570-ubuntu-respin/issues/117#issuecomment-533535275) for more details.
 
 ## Audio cracking/glitches during for example youtube watching
 Source: [arch linux wiki](https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting#Glitches.2C_skips_or_crackling)   
