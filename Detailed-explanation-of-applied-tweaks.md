@@ -1,10 +1,9 @@
-This guide will give you a detailed explanation of each applied tweak in the ISO.
+This guide will give you a detailed explanation of each applied tweak in the script.
 
 ## Contents
 1. [GRUB](#grub)
-2. [Intel and nVidia cards](#intel-and-nvidia-cards)
-3. [WiFi](#wifi)
-4. [Power management](#power-management)
+2. [Power management](#power-management)
+3. [Audio enhancement](#audio)
 
 ## GRUB
 The first tweak applied to the ISO is the list of boot options at in the GRUB entry. The added options are the following:
@@ -21,8 +20,6 @@ These the more important, as they allow to prevent nouveau (the open source nVid
 * `mem_sleep_default=deep`
 This fixes the resume problems with the nVidia card.
 The other options which disable SPECTRE/Meltdown patches for additional performance, though they're completely optional. The pre-built ISO doesn't disable them.
-## WiFi
-The build script simply downloads the latest firmware available for the Atheros WiFi card from [here](https://github.com/kvalo/ath10k-firmware).
 ## Power management
 For lowering power consumption, TLP gets automatically installed, together with powertop (a tool which lets you analyze in detail the various consumption of the system parts).
 Other than that, few experimental options for the Intel card are activated:
