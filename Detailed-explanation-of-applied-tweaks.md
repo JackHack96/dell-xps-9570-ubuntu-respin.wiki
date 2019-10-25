@@ -8,7 +8,7 @@ This guide will give you a detailed explanation of each applied tweak in the scr
 ## GRUB
 The first tweak applied to the ISO is the list of boot options at in the GRUB entry. The added options are the following:
 ```shell
-acpi_rev_override=1 acpi_osi=Linux scsi_mod.use_blk_mq=1 nouveau.modeset=0 nouveau.runpm=0 mem_sleep_default=deep
+acpi_rev_override=1 acpi_osi=Linux scsi_mod.use_blk_mq=1 vga=0 rdblacklist=nouveau nouveau.blacklist=1 nouveau.modeset=0 nouveau.runpm=0 mem_sleep_default=deep
 pti=off spectre_v2=off l1tf=off nospec_store_bypass_disable no_stf_barrier
 ```
 * `acpi_rev_override=1 acpi_osi=Linux`
