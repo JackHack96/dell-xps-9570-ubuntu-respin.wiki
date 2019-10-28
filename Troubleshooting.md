@@ -58,3 +58,7 @@ Windows will boot into Safemode and will require you to login.
 Open the Command Prompt as an admin again (Windows + R, type in cmd and press Ctrl+Shift+Enter)
 Run: bcdedit /deletevalue {current} safeboot
 Reboot.
+
+## Brightness control not working
+Try adding `acpi_backlight=native` and `thinkpad-acpi.brightness_enable=1` to `GRUB_CMDLINE_LINUX_DEFAULT` in `/etc/default/grub`. Then run `sudo update-grub` and reboot.
+For more details, see [here](https://github.com/JackHack96/dell-xps-9570-ubuntu-respin/issues/120)
